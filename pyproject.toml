@@ -1,0 +1,23 @@
+[project]
+name = "portfolio-monitor"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "certifi>=2026.11.20",
+    "numpy>=2.5.5",
+    "openai>=3.66.0",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+    "yfinance>=1.8.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

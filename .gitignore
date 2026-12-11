@@ -1,0 +1,19 @@
+# Secrets and local data
+.env
+data/
+*.db
+*.sqlite
+
+# Real portfolio files: only synthetic samples are committed
+*.csv
+!sample_data/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
